@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "820547253169",
+    "project_id": "rapex-f14e6",
+    "storage_bucket": "rapex-f14e6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820547253169:android:rapex_app_id",
+        "android_client_info": {
+          "package_name": "com.example.rapex_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA83O0FT3NQVpqUFQW3zVwPwbqlzoAyCmc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
